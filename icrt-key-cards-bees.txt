@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>聽ICRT學英語：ICRT News Bites: Wooden Key Cards &amp; Stingless Bees</title>
+<meta name="claude:search" content="An English listening lesson page built around an ICRT News Bites radio episode about hotel key cards made of Taiwan wood and stingless bees in Peru getting legal rights, for junior-high learners in Taiwan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="lesson-style.css">
+</head>
+<body>
+<!-- 這一課的內容：改這裡就好。畫面和功能在 lesson-engine2.js、音檔播放在 lesson-audio.js、外觀在 lesson-style.css -->
+<!-- 這一課沒有影片：用 ICRT 網站上的音檔（audio），所有時間都是音檔的秒數 -->
+<script>
+window.LESSON = {
+  "id": "icrt-key-cards-bees",
+  "title": "ICRT News Bites: Wooden Key Cards & Stingless Bees",
+  "series": "ICRT News Lunchbox｜News Bites",
+  "grade": "八年級",
+  "vid": "",
+  "audio": "https://www.icrt.com.tw/en/ext/rss/LunchBox/20261221NB.mp3",
+  "page": "https://www.icrt.com.tw/news_lunchbox.php?mlevel1=7&mlevel2=96",
+  "credit": "音檔與文本：ICRT News Lunchbox（News Bites，2026/12/22）",
+  "duration": 495.28,
+  "pdf": "icrt-key-cards-bees-worksheet.pdf",
+  "lang": "en-US",
+  "roles": {"n": {"emoji": "🎙️", "color": "#c8371f"}},
+  "pitch": {"主播": 1.1},
+  "scenes": [
+    [16.43, 42.88, "Opening: today's news.", "片頭：今天的新聞有什麼。"],
+    [42.88, 59.94, "Most hotel key cards are plastic.", "大多數飯店房卡是塑膠做的。"],
+    [59.94, 80.66, "Taiwan has a new key card made of real wood.", "台灣有一種真木頭做的新房卡。"],
+    [80.66, 105.33, "Wood from far away makes pollution.", "從遠方運來的木頭會造成汙染。"],
+    [105.33, 115.02, "Makers tried for more than two years.", "工匠試了兩年多才成功。"],
+    [115.02, 174.6, "Which trees? Good wood from well-cared-for forests.", "用哪些樹？來自好好照顧的森林。"],
+    [174.6, 204.52, "What are rights?", "什麼是權利？"],
+    [204.52, 235.86, "Stingless bees in Peru get legal rights.", "秘魯的無螫蜂得到法律權利。"],
+    [235.86, 275.07, "Stingless bees are small pollinators.", "無螫蜂是很小的授粉者。"],
+    [275.07, 299.1, "Fewer bees: forests, pesticides, climate change.", "蜂變少了：砍森林、農藥、氣候變遷。"],
+    [299.1, 342.56, "A special paper gives the bees rights.", "一份特別的宣言給蜜蜂權利。"],
+    [342.56, 376.08, "The idea is growing to other places.", "這個想法擴散到更多地方。"],
+    [376.08, 421.17, "Recap of today's news.", "重點回顧。"],
+    [421.17, 495.28, "News Flash: check in and check out.", "News Flash：check in 和 check out。"]
+  ],
+  "vocab": [
+    ["plastic", "n.", "塑膠", "Please don’t use plastic bags when you go shopping.", "去買東西時請不要用塑膠袋。", 56.83],
+    ["wooden", "adj.", "木製的", "My grandpa made me a wooden toy car.", "爺爺幫我做了一台木頭玩具車。", 71.65],
+    ["forest", "n.", "森林", "We saw many birds when we walked in the forest.", "我們在森林裡散步時看到很多鳥。", 68.9],
+    ["government", "n.", "政府", "The government built a new park in our city.", "政府在我們的城市蓋了一座新公園。", 66.11],
+    ["fuel", "n.", "燃料", "Cars need fuel to run.", "汽車需要燃料才能跑。", 91.14],
+    ["pollution", "n.", "汙染", "Air pollution makes it hard to breathe.", "空氣汙染讓人很難呼吸。", 93.86],
+    ["protect", "v.", "保護", "Wear a hat to protect your face from the sun.", "戴帽子保護你的臉不被太陽曬。", 142.22],
+    ["right", "n.", "權利", "Every child has the right to play.", "每個孩子都有玩的權利。", 182.93],
+    ["law", "n.", "法律", "Riding a scooter without a helmet is against the law.", "騎機車不戴安全帽是違法的。", 223.19],
+    ["insect", "n.", "昆蟲", "A butterfly is a beautiful insect.", "蝴蝶是一種美麗的昆蟲。", 231.11]
+  ],
+  "phrases": [
+    [46.89, 49.07, 2, "Have you ever ___ in a hotel?", "stayed", "你住過飯店嗎？"],
+    [49.09, 52.53, 3, "When you ___, the hotel gives you a key card.", "check in", "你辦理入住的時候，飯店會給你一張房卡。"],
+    [108.8, 110.96, 1, "Makers tried many ___.", "times", "工匠們試了很多次。"],
+    [110.86, 113.2, 2, "They worked for ___ two years.", "more than", "他們做了兩年多。"],
+    [180.22, 183.16, 3, "It's kind of like a rule that ___.", "keeps things fair", "它有點像一條讓事情公平的規則。"],
+    [244.11, 246.66, 3, "That is about the size of ___ of rice!", "a grain", "那大約是一粒米的大小！"],
+    [254.0, 256.22, 2, "These little bees have a ___.", "big job", "這些小蜜蜂有一個大任務。"],
+    [264.75, 267.77, 1, "Then the flower can make fruits and ___.", "seeds", "然後花就能結出果實和種子。"],
+    [277.44, 281.06, 3, "The number of stingless bees is ___.", "going down", "無螫蜂的數量正在減少。"],
+    [287.11, 289.99, 2, "Climate change makes the weather ___.", "different", "氣候變遷讓天氣變得不一樣。"]
+  ],
+  "quiz": [
+    ["What are most key cards made of?", ["Plastic", "Wood", "Paper", "Metal"], 0, 56.23],
+    ["Where did the team see wooden key cards?", ["In Japan and Korea", "In Australia and the UK", "In the US and Canada", "In Peru and Brazil"], 1, 71.05],
+    ["Why is wood from Taiwan better for Earth?", ["It is cheaper.", "It is softer.", "It does not travel far.", "It smells nice."], 2, 99.03],
+    ["How many hotels are using the new cards?", ["Two", "Five", "Fourteen", "More than 10"], 3, 152.27],
+    ["How big are some stingless bees?", ["About 5 millimeters", "About 5 centimeters", "As big as a key card", "As big as a flower"], 0, 240.42],
+    ["Which is NOT a reason why there are fewer bees?", ["Forests are cut down.", "Farm chemicals hurt them.", "There are too many flowers.", "The weather is changing."], 2, 280.21],
+    ["Groups from how many countries asked for help?", ["2", "10", "14", "600"], 2, 361.61],
+    ["What does “check out” mean?", ["To arrive at a hotel", "To leave the hotel and say goodbye", "To look for a key card", "To walk to the front desk"], 1, 446.63]
+  ],
+  "useful": [
+    ["🏨 在飯店辦入住", [[434.98, 436.65, "You walk to the front desk.", "你走到櫃台。", "front desk 櫃台"], [436.61, 437.7, "You say your name.", "你說出你的名字。", "say your name 報上名字"], [437.6, 439.85, "And you get the key card for your room.", "然後你拿到房間的房卡。", "the key card for + 地方"], [55.26, 56.75, "The door opens.", "門開了。", "主詞是第三人稱單數，動詞加 s"], [447.48, 451.15, "Check out means to leave the hotel and say goodbye.", "退房的意思是離開飯店、說再見。", "A means to + 動詞原形：A 的意思是…"]]],
+    ["🌍 說原因和結果", [[99.88, 102.84, "Wood from Taiwan does not travel far.", "台灣的木頭不用運很遠。", "does not + 動詞原形"], [102.81, 105.46, "That means it's better for Earth.", "這表示它對地球比較好。", "That means… 這表示…"], [96.19, 99.67, "So the team decided to use wood from Taiwan.", "所以團隊決定用台灣的木頭。", "decide to + 動詞原形：決定做…"], [267.75, 271.23, "Without pollinators, many plants cannot grow.", "沒有授粉者，很多植物就長不大。", "Without + 名詞：沒有…"], [281.06, 283.41, "Forests are being cut down.", "森林正在被砍伐。", "cut down 砍倒"]]],
+    ["💪 努力和成功", [[105.48, 108.82, "But making a wooden key card is not easy.", "但是做木頭房卡並不容易。", "V-ing 當主詞：做…不容易"], [113.16, 115.11, "And finally, they did it!", "最後他們成功了！", "did it 做到了"], [78.02, 80.25, "We can do this in Taiwan too!", "我們在台灣也做得到！", "can + 動詞原形"], [299.25, 301.28, "Many groups worked together.", "很多團體一起合作。", "work together 合作"], [355.44, 357.56, "And the idea is growing!", "這個想法越來越多人支持！", "be + V-ing 現在進行式"]]],
+    ["🐝 談權利和問題", [[185.14, 186.66, "You have the right to be safe.", "你有安全的權利。", "have the right to + 動詞原形"], [190.03, 193.75, "And if someone breaks these laws, you can ask for help.", "如果有人違反這些法律，你可以求助。", "ask for help 求助"], [198.07, 199.96, "What if it cannot talk?", "如果牠不會說話呢？", "What if…? 如果…怎麼辦？"], [275.22, 277.54, "But there is a problem.", "但是有一個問題。", "There is + 單數名詞"], [360.43, 362.56, "Two more towns have said yes.", "又有兩個城鎮同意了。", "have + 過去分詞 現在完成式"]]]
+  ],
+  "preds": [
+    {"t": 63.96, "q": "What is the new key card made of?", "zh": "新的房卡是用什麼做的？", "o": ["Real wood", "Paper", "Glass"], "c": 0},
+    {"t": 95.86, "q": "What will the team do?", "zh": "團隊會怎麼做？", "o": ["Use wood from Taiwan", "Stop making key cards", "Use more plastic"], "c": 0},
+    {"t": 112.98, "q": "Did the makers do it?", "zh": "工匠們最後成功了嗎？", "o": ["No, they gave up.", "Yes, they did it!", "They are still trying."], "c": 1},
+    {"t": 220.7, "q": "What are these bees called?", "zh": "這些蜜蜂叫什麼？", "o": ["Honey bees", "Stingless bees", "Killer bees"], "c": 1},
+    {"t": 441.15, "q": "What is the opposite of “check in”?", "zh": "check in 的相反是什麼？", "o": ["Check up", "Check on", "Check out"], "c": 2}
+  ],
+  "show": [
+    {"t": "🎬 場景 1：新的房卡", "s": 57.08, "e": 66.15, "l": [["n", "主播", "Most key cards are made of <b>plastic</b>.", "大多數房卡是塑膠做的。", [57.08, 60.11], [57.23, 57.67, 57.93, 58.46, 58.59, 58.89, 58.99]], ["n", "主播", "But now, in Taiwan, there is a <b>new kind</b> of key card.", "但現在台灣有一種新的房卡。", [60.09, 64.06], [60.24, 60.41, 60.69, 60.82, 61.54, 61.97, 62.18, 62.22, 62.62, 62.93, 63.04, 63.31]], ["n", "主播", "It is made of <b>real wood</b>!", "它是用真的木頭做的！", [64.09, 66.15], [64.24, 64.36, 64.64, 65.04, 65.28, 65.53]]]},
+    {"t": "🎬 場景 2：木頭從哪裡來", "s": 87.51, "e": 95.96, "l": [["n", "主播", "Wood from far away has to <b>travel</b> a long way.", "從遠方來的木頭要運很遠。", [87.51, 91.31], [87.66, 87.97, 88.22, 88.55, 88.97, 89.35, 89.46, 90.12, 90.15, 90.6]], ["n", "主播", "Ships and trucks use <b>fuel</b>.", "船和卡車會用燃料。", [91.39, 94.09], [91.54, 92.11, 92.4, 93.04, 93.33]], ["n", "主播", "That makes <b>pollution</b>.", "那會造成汙染。", [94.08, 95.96], [94.23, 94.57, 94.94]]]},
+    {"t": "🎬 場景 3：蜜蜂的權利", "s": 315.59, "e": 327.24, "l": [["n", "主播", "The right to exist and to <b>live well</b>.", "生存和好好生活的權利。", [315.59, 318.83], [315.74, 315.92, 316.21, 316.41, 317.12, 317.51, 317.64, 317.99]], ["n", "主播", "The right to a <b>healthy home</b>, free of pollution and harmful chemicals.", "擁有健康家園、沒有汙染和有害化學物質的權利。", [318.76, 324.03], [318.91, 319.05, 319.52, 319.72, 319.76, 320.29, 321.13, 321.4, 321.55, 322.28, 322.55, 322.92]], ["n", "主播", "The right to have someone <b>speak</b> for them.", "有人替牠們發聲的權利。", [323.96, 327.24], [324.11, 324.31, 324.78, 324.9, 325.16, 325.68, 326.0, 326.16]]]}
+  ],
+  "ws": {"grid": ["YLJWUPJTVUGGF", "NJDOEOTNFRTFR", "IMFOOLMETPEAK", "NAUDSLECBVLGJ", "SMEEOUEFIJRCF", "EVLNTTPJRWDAO", "CJFDOIJLSITRR", "TDPRMOJEAIGCE", "LRPJINRFOSFHS", "AGOVERNMENTAT", "WKDWHVGPELEIW", "BVPYRUIUDHMFC", "DBSFHPEWBCOGO"], "place": [["GOVERNMENT", 9, 1, 9, 10], ["POLLUTION", 0, 5, 8, 5], ["PLASTIC", 5, 6, 11, 12], ["PROTECT", 8, 2, 2, 8], ["WOODEN", 0, 3, 5, 3], ["FOREST", 4, 12, 9, 12], ["INSECT", 2, 0, 7, 0], ["RIGHT", 5, 8, 9, 12], ["FUEL", 2, 2, 5, 2], ["LAW", 8, 0, 10, 0]]},
+  "vdefs": {"plastic": "a light material made by people, used for bags, bottles and cards", "wooden": "made of wood", "forest": "a big area with a lot of trees", "government": "the group of people who run a country or a city", "fuel": "something like gas or oil that is burned to make cars and ships move", "pollution": "dirty air, water or land that is bad for living things", "protect": "to keep someone or something safe", "right": "something that the law says you can have or do", "law": "a rule that everyone in a country or a town must follow", "insect": "a very small animal with six legs, like a bee or an ant"}
+};
+</script>
+<script src="lesson-audio.js"></script>
+<script src="lesson-engine2.js"></script>
+</body>
+</html>
